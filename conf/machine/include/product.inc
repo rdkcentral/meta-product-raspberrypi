@@ -81,6 +81,8 @@ BROWSER_MEMORYPROFILE = "fhd"
 # This distro feature may be removed once the new OSS consumption method is fully adopted across all platforms.
 DISTRO_FEATURES:append = " STACK_LAYER_OSS_SUPPORT"
 
+DISTRO_FEATURES:append = " use_westeros_essrmgr_uds"
+
 # Temporarily disable mTLS for telemetry2_0 until client-side mTLS support is available
 CFLAGS:remove:pn-telemetry = "-DENABLE_MTLS"
 
